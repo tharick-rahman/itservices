@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account - ITera</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Auth Wrapper (Signup) -->
+  <div class="auth-wrapper reveal zoom-in">
+    <div class="auth-header">
+      <a href="index.html" class="logo">
+<img src="assets/stack logo.png" alt="logo">
+      </a>
+      <p>Join us today! Create your new account.</p>
+    </div>
+
+    <form id="signupForm" action="login.html">
+      <div class="input-group">
+        <input type="text" id="fullname" placeholder="Full Name" required>
+        <i class="fa-solid fa-user"></i>
+      </div>
+      <div class="input-group">
+        <input type="email" id="signupEmail" placeholder="Email Address" required>
+        <i class="fa-solid fa-envelope"></i>
+      </div>
+      <div class="input-group">
+        <input type="password" id="signupPassword" placeholder="Password" required>
+        <i class="fa-solid fa-lock"></i>
+      </div>
+      <div class="input-group">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+        <i class="fa-solid fa-lock"></i>
+      </div>
+
+      <div class="form-links" style="margin-bottom: 25px;">
+        <label style="display: flex; gap: 8px; align-items: flex-start; color: var(--text-muted); cursor: pointer; font-size: 0.85rem;">
+          <input type="checkbox" required style="margin-top: 3px;"> 
+          <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">
+        Create Account <i class="fa-solid fa-user-plus" style="margin-left: 5px;"></i>
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      <p>Already have an account? <a href="login.html">Login Here</a></p>
+      <p style="margin-top: 15px;"><a href="index.html" style="color: var(--text-muted);"><i class="fa-solid fa-arrow-left"></i> Back to Home</a></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Validation for confirm password on Signup
+    const signupForm = document.getElementById('signupForm');
+    if(signupForm) {
+      signupForm.addEventListener('submit', function(e) {
+        const pass = document.getElementById('signupPassword').value;
+        const conf = document.getElementById('confirmPassword').value;
+        if(pass !== conf) {
+          e.preventDefault();
+          alert('Passwords do not match!');
+          document.getElementById('confirmPassword').classList.add('error');
+        } else {
+          // Show checking and route to login
+          e.preventDefault();
+          let btn = this.querySelector('button[type="submit"]');
+          btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Creating...';
+          setTimeout(() => {
+            window.location.href = 'login.html';
+          }, 1500);
+        }
+      });
+
+      document.getElementById('confirmPassword').addEventListener('input', function() {
+        this.classList.remove('error');
+      });
+    }
+  </script>
+</body>
+</html>

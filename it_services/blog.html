@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog & Insights - ITera</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+      <img src="assets/stack logo.png" alt="logo" >
+      </a>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="login.html" class="btn btn-outline">Login</a></li>
+        <li class="nav-item">
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  
+
+  <!-- Featured Post -->
+  <section class="featured-post">
+    <div class="container">
+      <div class="featured-card reveal slide-up">
+        <div class="featured-img">
+          <span class="featured-badge">Featured</span>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop" alt="Technology Future">
+        </div>
+        <div class="featured-content">
+          <div class="featured-meta">
+            <span><i class="fa-solid fa-calendar"></i> October 24, 2023</span>
+            <span><i class="fa-solid fa-user"></i> Adminstrator</span>
+            <span><i class="fa-solid fa-folder"></i> Innovation</span>
+          </div>
+          <h2><a href="404.html">The Future of Edge Computing and Its Impact on IoT Data Processing</a></h2>
+          <p>As the number of Internet of Things (IoT) devices explodes, sending all data back to the central cloud for processing is becoming inefficient. Edge computing brings processing power closer to the data source. In this deep dive, we explore how this shift will redefine network architectures.</p>
+          <a href="404.html" class="btn btn-primary">Read Complete Guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <section class="categories-filter section" style="padding: 20px 0 40px;">
+    <div class="container reveal fade-in">
+      <div class="filter-list">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Cybersecurity</button>
+        <button class="filter-btn">Cloud</button>
+        <button class="filter-btn">AI & ML</button>
+        <button class="filter-btn">Development</button>
+        <button class="filter-btn">Company News</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Grid & Sidebar -->
+  <section class="section pt-0">
+    <div class="container main-blog-wrapper">
+      
+      <!-- Left List -->
+      <div class="post-list stagger-container">
+        <!-- Post 1 -->
+        <article class="list-card reveal">
+          <div class="list-img">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop" alt="Cybersecurity Blog">
+          </div>
+          <div class="list-content">
+            <div class="featured-meta">
+              <span><i class="fa-solid fa-calendar"></i> Oct 12, 2023</span>
+              <span><i class="fa-solid fa-folder"></i> Cybersecurity</span>
+            </div>
+            <h3><a href="404.html ">Top 5 Cybersecurity Threats in 2024 and How to Prevent Them</a></h3>
+            <p>From social engineering attacks to advanced ransomware strains, we dissect the biggest threats facing modern enterprises today.</p>
+            <a href="404.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="list-card reveal">
+          <div class="list-img">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" alt="Cloud tech">
+          </div>
+          <div class="list-content">
+            <div class="featured-meta">
+              <span><i class="fa-solid fa-calendar"></i> Oct 05, 2023</span>
+              <span><i class="fa-solid fa-folder"></i> Cloud</span>
+            </div>
+            <h3><a href="404.html">Why Cloud Migration is Crucial for Modern Scaling Businesses</a></h3>
+            <p>On-premise servers are becoming a bottleneck for agility. Learn why jumping to AWS or Azure could permanently solve scalability issues.</p>
+            <a href="404.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="list-card reveal">
+          <div class="list-img">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop" alt="Team">
+          </div>
+          <div class="list-content">
+            <div class="featured-meta">
+              <span><i class="fa-solid fa-calendar"></i> Sep 28, 2023</span>
+              <span><i class="fa-solid fa-folder"></i> Company News</span>
+            </div>
+            <h3><a href="404.html">Building a Resilient IT Team in a Remote Work Era</a></h3>
+            <p>How ITera manages to maintain culture, productivity, and security with a workforce distributed across 15 time zones.</p>
+            <a href="404.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Pagination -->
+        <div class="pagination reveal">
+          <a href="404.html" class="page-btn"><i class="fa-solid fa-chevron-left"></i></a>
+          <a href="404.html" class="page-btn active">1</a>
+          <a href="404.html" class="page-btn">2</a>
+          <a href="404.html" class="page-btn">3</a>
+          <a href="404.html" class="page-btn">...</a>
+          <a href="404.html" class="page-btn"><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Right Sidebar -->
+      <aside class="sidebar stagger-container">
+        
+        <!-- Author Spotlight -->
+        <div class="sidebar-widget author-spotlight reveal">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1974&auto=format&fit=crop" alt="Editor" class="author-spot-img">
+          <h4>James Carter</h4>
+          <p>Chief Editor & Tech Analyst</p>
+          <p style="font-size: 0.95rem; margin-bottom: 0;">James brings 15 years of Silicon Valley experience, breaking down complex tech trends for business leaders.</p>
+        </div>
+
+        <!-- Popular Posts -->
+        <div class="sidebar-widget reveal">
+          <h3 class="widget-title">Popular Posts</h3>
+          <div class="popular-posts-list">
+            <div class="popular-post-item">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop" alt="Software">
+              <div class="popular-post-info">
+                <h5><a href="404.html">The Ultimate API Integration Checklist</a></h5>
+                <span>Aug 12, 2023</span>
+              </div>
+            </div>
+            <div class="popular-post-item">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop" alt="Tech">
+              <div class="popular-post-info">
+                <h5><a href="404.html">Understanding Microservices vs Monolith</a></h5>
+                <span>Jul 22, 2023</span>
+              </div>
+            </div>
+            <div class="popular-post-item">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="Data">
+              <div class="popular-post-info">
+                <h5><a href="404.html">Demystifying Big Data Analytics</a></h5>
+                <span>Jun 05, 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Newsletter form side -->
+        <div class="sidebar-widget reveal" style="background-color: var(--primary-color); color: #fff;">
+          <h3 class="widget-title" style="color:#fff;">Subscribe</h3>
+          <p style="margin-bottom: 20px; font-size: 0.95rem;">Get tech updates weekly.</p>
+          <form style="display: flex; flex-direction: column; gap: 10px;">
+            <input type="email" placeholder="Email Address" required style="padding: 10px; border-radius: 6px; border:none;">
+            <button type="submit" class="btn btn-outline" style="color:#fff; border-color:#fff;">Join Now</button>
+          </form>
+        </div>
+
+        <!-- Social Share Widget -->
+        <div class="sidebar-widget reveal">
+          <h3 class="widget-title">Follow Us</h3>
+          <div class="sidebar-socials">
+            <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+            <a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container reveal slide-up">
+      <h2>Have a Project in Mind?</h2>
+      <p>Consult with our experts to turn your vision into an engineered reality.</p>
+      <a href="contact.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 15px 40px;">Discuss Your Project</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-col">
+              <a href="index.html" class="logo">
+     <img src="assets/stack logo.png" alt="logo">
+      </a>
+          <p>We provide comprehensive IT solutions and services helping businesses leverage technology for rapid growth and supreme stability.</p>
+          <div class="social-links">
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Cloud Computing</a></li>
+            <li><a href="services.html">Cybersecurity</a></li>
+            <li><a href="services.html">Custom Software</a></li>
+            <li><a href="services.html">IT Consulting</a></li>
+            <li><a href="services.html">Data Analytics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot"></i> 123 Tech Avenue, NY 10001</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fa-solid fa-envelope"></i> info@stackly.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Fri, 9:00AM - 6:00PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stackly Technology All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

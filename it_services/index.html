@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITera - Modern IT Services & Solutions</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+     <img src="assets/stack logo.png" alt="logo">
+      </a>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="login.html" class="btn btn-outline">Login</a></li>
+        <li class="nav-item">
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text reveal slide-left">
+        <h1>Empowering Your Business Through <span>Innovation</span></h1>
+        <p>We provide award-winning IT services and solutions designed to propel your business into the digital future.</p>
+        <div class="hero-buttons">
+          <a href="services.html" class="btn btn-primary">Discover Services</a>
+          <a href="contact.html" class="btn btn-outline">Get a Quote</a>
+        </div>
+      </div>
+      <div class="hero-image reveal slide-right">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop" alt="IT Team working on project">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Snippet -->
+  <section class="section about-snippet" id="about">
+    <div class="container">
+      <div class="about-snippet-img reveal slide-left">
+        <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=2069&auto=format&fit=crop" alt="Tech Office">
+      </div>
+      <div class="about-snippet-text reveal slide-right">
+        <p class="section-subtitle" style="margin:0;">Who We Are</p>
+        <h2>Your Trusted Partner in Global IT Solutions</h2>
+        <p>With over a decade of experience, we specialize in building scalable, secure, and modern digital products that solve complex business challenges. We are more than an agency; we are your strategic technology partner.</p>
+        <ul class="features-list">
+          <li><i class="fa-solid fa-check-circle"></i> Proven Track Record of Success</li>
+          <li><i class="fa-solid fa-check-circle"></i> Highly Skilled Certified Experts</li>
+          <li><i class="fa-solid fa-check-circle"></i> 24/7 Premium Support</li>
+        </ul>
+        <a href="about.html" class="btn btn-primary">More About Us <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="section services-section" id="services">
+    <div class="container text-center">
+      <p class="section-subtitle">What We Do</p>
+      <h2 class="section-title reveal fade-in">Our Core Services</h2>
+      
+      <div class="services-grid stagger-container">
+        <!-- Card 1 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+          <h3>Cloud Computing</h3>
+          <p>Seamless migration and management of multi-cloud architectures to enhance scalability.</p>
+          <a href="services.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Cybersecurity</h3>
+          <p>Advanced threat protection and infrastructure security to safeguard your data assets.</p>
+          <a href="services.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Custom Software Dev</h3>
+          <p>Tailor-made software solutions engineered for performance and reliability.</p>
+          <a href="services.html" class="service-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="section-title reveal fade-in">Why Choose Us</h2>
+      <p class="section-subtitle reveal fade-in">We go above and beyond to ensure our clients receive the best technological solutions available in the market.</p>
+      
+      <div class="features-grid stagger-container">
+        <div class="feature-item reveal custom-hover">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Fast Execution</h3>
+          <p>Agile methodologies ensuring rapid delivery.</p>
+        </div>
+        <div class="feature-item reveal custom-hover">
+          <i class="fa-solid fa-headset"></i>
+          <h3>Expert Support</h3>
+          <p>Dedicated engineers ready to assist anytime.</p>
+        </div>
+        <div class="feature-item reveal custom-hover">
+          <i class="fa-solid fa-bullseye"></i>
+          <h3>Result Oriented</h3>
+          <p>Focusing on metrics that matter to your ROI.</p>
+        </div>
+        <div class="feature-item reveal custom-hover">
+          <i class="fa-solid fa-lock"></i>
+          <h3>High Security</h3>
+          <p>Enterprise-grade security integrations built-in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Ticker -->
+  <section class="tech-stack-section">
+    <div class="tech-ticker">
+      <div class="tech-track">
+        <div class="tech-logo"><i class="fa-brands fa-aws"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-docker"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-react"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-python"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-node-js"></i></div>
+        <!-- Duplicate for infinite scroll -->
+        <div class="tech-logo"><i class="fa-brands fa-aws"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-docker"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-react"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-python"></i></div>
+        <div class="tech-logo"><i class="fa-brands fa-node-js"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container stats-grid stagger-container">
+      <div class="stat-item reveal">
+        <h2>500+</h2>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat-item reveal">
+        <h2>120+</h2>
+        <p>IT Experts</p>
+      </div>
+      <div class="stat-item reveal">
+        <h2>98%</h2>
+        <p>Client Satisfaction</p>
+      </div>
+      <div class="stat-item reveal">
+        <h2>15+</h2>
+        <p>Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section">
+    <div class="container text-center">
+      <p class="section-subtitle">Real Stories</p>
+      <h2 class="section-title reveal fade-in">What Our Clients Say</h2>
+      
+      <div class="testimonials-grid stagger-container text-left" style="text-align: left;">
+        <div class="testimonial-card reveal">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+          <p class="testimonial-text">"ITera transformed our outdated infrastructure into a seamless, highly scalable cloud engine. Their team is simply phenomenal."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop" alt="Client 1" class="author-img">
+            <div class="author-info">
+              <h4>Michael Roberts</h4>
+              <p>CTO, FinTech Global</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+          <p class="testimonial-text">"We rely on ITera for all our cybersecurity needs. I can sleep peacefully knowing our data is protected by the best."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="Client 2" class="author-img">
+            <div class="author-info">
+              <h4>Sarah Jenkins</h4>
+              <p>CEO, HealthPlus</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+          <p class="testimonial-text">"From design to deployment, the app development journey with ITera was smooth, agile, and totally professional."</p>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop" alt="Client 3" class="author-img">
+            <div class="author-info">
+              <h4>David Chen</h4>
+              <p>Founder, StartUp Hub</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview -->
+  <section class="section blog-section" id="blog">
+    <div class="container text-center">
+      <p class="section-subtitle">Our News</p>
+      <h2 class="section-title reveal fade-in">Latest Insights</h2>
+      
+      <div class="blog-grid stagger-container" style="text-align: left;">
+        <!-- Blog 1 -->
+        <div class="blog-card reveal">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop" alt="Cybersecurity Blog">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fa-solid fa-calendar"></i> Oct 12, 2023</span>
+              <span><i class="fa-solid fa-user"></i> Admin</span>
+            </div>
+            <h3><a href="blog.html">Top 5 Cybersecurity Threats in 2024 and How to Prevent Them</a></h3>
+            <a href="blog.html" class="service-link">Read More</a>
+          </div>
+        </div>
+        <!-- Blog 2 -->
+        <div class="blog-card reveal">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" alt="Cloud tech">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fa-solid fa-calendar"></i> Oct 05, 2023</span>
+              <span><i class="fa-solid fa-user"></i> Tech Team</span>
+            </div>
+            <h3><a href="blog.html">Why Cloud Migration is Crucial for Modern Scaling Businesses</a></h3>
+            <a href="blog.html" class="service-link">Read More</a>
+          </div>
+        </div>
+        <!-- Blog 3 -->
+        <div class="blog-card reveal">
+          <div class="blog-img">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop" alt="Team">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fa-solid fa-calendar"></i> Sep 28, 2023</span>
+              <span><i class="fa-solid fa-user"></i> HR</span>
+            </div>
+            <h3><a href="blog.html">Building a Resilient IT Team in a Remote Work Era</a></h3>
+            <a href="blog.html" class="service-link">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="container reveal zoom-in">
+      <div class="newsletter-box">
+        <div class="newsletter-text">
+          <h3>Subscribe to our Newsletter</h3>
+          <p>Get the latest updates and tech news right in your inbox.</p>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email Address" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container reveal slide-up">
+      <h2>Ready to Transform Your Business?</h2>
+      <p>Contact us today to discuss your project requirements and let us help you achieve your goals.</p>
+      <a href="contact.html" class="btn btn-primary" style="font-size: 1.2rem; padding: 15px 40px;">Get Started Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+         <a href="index.html" class="logo">
+     <img src="assets/stack logo.png" alt="logo">
+      </a>
+          <p>We provide comprehensive IT solutions and services helping businesses leverage technology for rapid growth and supreme stability.</p>
+          <div class="social-links">
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Cloud Computing</a></li>
+            <li><a href="services.html">Cybersecurity</a></li>
+            <li><a href="services.html">Custom Software</a></li>
+            <li><a href="services.html">IT Consulting</a></li>
+            <li><a href="services.html">Data Analytics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot"></i> 123 Tech Avenue, NY 10001</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fa-solid fa-envelope"></i> info@stackly.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Fri, 9:00AM - 6:00PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stackly Technology All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

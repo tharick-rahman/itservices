@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - ITera</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="loader-wrapper">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+      <img src="assets/stack logo.png" alt="logo" >
+      </a>
+      
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+        <li class="nav-item"><a href="login.html" class="btn btn-outline">Login</a></li>
+        <li class="nav-item">
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+      </ul>
+
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+ 
+
+  <!-- Contact Methods Grid -->
+  <section class="contact-methods">
+    <div class="container methods-grid stagger-container">
+      <!-- Method 1 -->
+      <div class="method-card reveal">
+        <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+        <h3>Email Us</h3>
+        <p>Drop us a line anytime. We usually reply within 24 hours.</p>
+        <a href="mailto:hello@itera.com" class="method-link">hello@itera.com</a>
+      </div>
+      <!-- Method 2 -->
+      <div class="method-card reveal">
+        <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+        <h3>Call Us</h3>
+        <p>Talk to our friendly support team directly.</p>
+        <a href="tel:+15551234567" class="method-link">+1 (555) 123-4567</a>
+      </div>
+      <!-- Method 3 -->
+      <div class="method-card reveal">
+        <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <h3>Visit Us</h3>
+        <p>Come have a coffee at our headquarters.</p>
+        <a href="404.html" class="method-link">View on Map</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Content -->
+  <section class="contact-main section pt-0">
+    <div class="container contact-layout">
+      
+      <!-- Contact Form -->
+      <div class="form-container reveal slide-left">
+        <h3 style="font-size: 1.8rem; margin-bottom: 30px;">Send a Message</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" class="form-control" placeholder="How can we help?">
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" class="form-control" placeholder="Describe your project or inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">
+            Send Message <i class="fa-solid fa-paper-plane" style="margin-left: 5px;"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Contact Sidebar Info -->
+      <div class="contact-info-sidebar reveal slide-right">
+        <h2>We’re Global</h2>
+        <p>From New York to Singapore, ITera operates globally, delivering localized expertise paired with world-class engineering capabilities.</p>
+        
+        <div class="global-offices stagger-container">
+          <h3>Our Offices</h3>
+          <div class="office-list">
+            <!-- Office 1 -->
+            <div class="office-item reveal">
+              <i class="fa-solid fa-building"></i>
+              <div>
+                <h4>New York (HQ)</h4>
+                <p>123 Tech Avenue, Suite 500<br>New York, NY 10001</p>
+              </div>
+            </div>
+            <!-- Office 2 -->
+            <div class="office-item reveal">
+              <i class="fa-solid fa-building"></i>
+              <div>
+                <h4>London</h4>
+                <p>45 Innovation Way, Canary Wharf<br>London, E14 5AB</p>
+              </div>
+            </div>
+            <!-- Office 3 -->
+            <div class="office-item reveal">
+              <i class="fa-solid fa-building"></i>
+              <div>
+                <h4>Singapore</h4>
+                <p>8 Marina View, Asia Square<br>Singapore 018960</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="connect-with-us reveal">
+          <h3>Connect With Us</h3>
+          <div class="social-grid">
+            <a href="404.html" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="404.html" class="social-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="404.html" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Helpdesk Section -->
+  <section class="helpdesk-section">
+    <div class="container reveal zoom-in">
+      <div class="helpdesk-box">
+        <i class="fa-solid fa-headset"></i>
+        <h3>Existing Customer?</h3>
+        <p style="font-size: 1.1rem; opacity: 0.9;">Visit our dedicated support portal for immediate assistance, ticketing, and live chat with our engineering team.</p>
+        <a href="404.html" class="btn btn-outline" style="padding: 15px 40px; font-size: 1.1rem;">Access Support Desk <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="contact-map" id="map">
+      <div class="map-container">
+  <iframe 
+    src="https://maps.google.com/maps?q=Times%20Square%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    width="100%" 
+    height="400" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy">
+  </iframe>
+</div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+        <a href="index.html" class="logo">
+     <img src="assets/stack logo.png" alt="logo">
+      </a>
+          <p>We provide comprehensive IT solutions and services helping businesses leverage technology for rapid growth and supreme stability.</p>
+          <div class="social-links">
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="404.html" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Cloud Computing</a></li>
+            <li><a href="services.html">Cybersecurity</a></li>
+            <li><a href="services.html">Custom Software</a></li>
+            <li><a href="services.html">IT Consulting</a></li>
+            <li><a href="services.html">Data Analytics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-location-dot"></i> 123 Tech Avenue, NY 10001</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+            <li><i class="fa-solid fa-envelope"></i> info@itera.com</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Fri, 9:00AM - 6:00PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ITera Technology All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

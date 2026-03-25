@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Dashboard </title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-page">
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- Auth Wrapper (Login) -->
+  <div class="auth-wrapper reveal zoom-in" id="authWrapper">
+    <div class="auth-header">
+      <a href="index.html" class="logo">
+<img src="assets/stack logo.png" alt="logo">
+      </a>
+      <p>Welcome back! Please login to your account.</p>
+    </div>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Email Address" required>
+        <i class="fa-solid fa-envelope"></i>
+      </div>
+      <div class="input-group">
+        <input type="password" id="password" placeholder="Password" required>
+        <i class="fa-solid fa-lock"></i>
+      </div>
+      <div class="input-group">
+        <select id="role" required>
+          <option value="employee">Employee Portal</option>
+          <option value="admin">Admin Dashboard</option>
+        </select>
+        <i class="fa-solid fa-users"></i>
+      </div>
+
+      <div class="form-links">
+        <label style="display: flex; gap: 8px; align-items: center; color: var(--text-muted); cursor: pointer;">
+          <input type="checkbox"> Remember me
+        </label>
+        <a href="signup.html">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">
+        Login to Account <i class="fa-solid fa-arrow-right" style="margin-left: 5px;"></i>
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      <p>Don't have an account? <a href="signup.html">Create an Account</a></p>
+      <p style="margin-top: 15px;"><a href="index.html" style="color: var(--text-muted);"><i class="fa-solid fa-arrow-left"></i> Back to Home</a></p>
+    </div>
+  </div>
+
+  <!-- Dashboard Wrapper (Hidden Initially) -->
+  <div class="dashboard-wrapper" id="dashboardWrapper">
+    
+    <!-- Sidebar -->
+    <aside class="dash-sidebar">
+      <div class="dash-logo logo">
+        <a href="index.html" class="logo">
+     <img src="assets/stack logo.png" alt="logo">
+      </a>
+      </div>
+      <nav class="dash-nav">
+        <a href="#" class="dash-link active"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+        <a href="404.html" class="dash-link"><i class="fa-solid fa-folder-open"></i> Projects</a>
+        <a href="404.html" class="dash-link"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+        <a href="404.html" class="dash-link"><i class="fa-solid fa-users"></i> Team</a>
+        <a href="404.html" class="dash-link"><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+      <div class="dash-bottom">
+        <a href="index.html" class="dash-link" style="color: #ef4444;" id="logoutBtn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dash-main">
+      <!-- Header -->
+      <header class="dash-header">
+        <div class="dash-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search projects or members...">
+        </div>
+        <div class="dash-profile">
+          <div style="text-align: right;">
+            <h4>John Doe</h4>
+            <p id="roleDisplay">Employee</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=100&auto=format&fit=crop" alt="Profile">
+        </div>
+      </header>
+
+      <!-- Content Area -->
+      <div class="dash-content">
+        <h2 class="dash-title">Overview Dashboard</h2>
+        
+        <!-- Stats -->
+        <div class="stats-grid-sm">
+          <div class="stat-card-sm">
+            <div class="stat-card-top">
+              <span>Total Projects</span>
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3>24</h3>
+            <span class="trend"><i class="fa-solid fa-arrow-up"></i> 12% from last month</span>
+          </div>
+          <div class="stat-card-sm">
+            <div class="stat-card-top">
+              <span>Active Tasks</span>
+              <i class="fa-solid fa-list-check"></i>
+            </div>
+            <h3>145</h3>
+            <span class="trend" style="color: #ef4444;"><i class="fa-solid fa-arrow-down"></i> 5% from last month</span>
+          </div>
+          <div class="stat-card-sm">
+            <div class="stat-card-top">
+              <span>Team Members</span>
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h3>48</h3>
+            <span class="trend"><i class="fa-solid fa-arrow-up"></i> 2 new this week</span>
+          </div>
+        </div>
+
+        <!-- Activity & Tasks -->
+        <div class="dash-activity-grid">
+          
+          <!-- Activity Feed -->
+          <div class="dash-box">
+            <h3>Recent Activity <a href="#" style="font-size: 0.9rem; font-weight: 500; color: var(--primary-color);">View All</a></h3>
+            <div class="activity-list">
+              <div class="activity-item">
+                <div class="activity-icon"><i class="fa-solid fa-code-commit"></i></div>
+                <div class="activity-details">
+                  <h5>Code merge to main branch</h5>
+                  <p>CyberSec App - 10 mins ago by Sarah Jenkins</p>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                <div class="activity-details">
+                  <h5>AWS Infrastructure scaled up</h5>
+                  <p>Cloud Team - 2 hours ago</p>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-icon"><i class="fa-solid fa-check-double"></i></div>
+                <div class="activity-details">
+                  <h5>Frontend deployment successful</h5>
+                  <p>FinTech Global - 5 hours ago</p>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-icon"><i class="fa-solid fa-user-plus"></i></div>
+                <div class="activity-details">
+                  <h5>New member joined project</h5>
+                  <p>Michael Fox joined iOS Dev Team - 1 day ago</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pending Tasks -->
+          <div class="dash-box">
+            <h3>My Tasks</h3>
+            <div class="task-item">
+              <div>
+                <h5>Update SSL Certificates</h5>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Due Tomorrow</p>
+              </div>
+              <span class="t-status t-pending">Pending</span>
+            </div>
+            <div class="task-item">
+              <div>
+                <h5>Client Demo Setup</h5>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Due Today</p>
+              </div>
+              <span class="t-status t-done">Done</span>
+            </div>
+            <div class="task-item">
+              <div>
+                <h5>Database Migration</h5>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Due Friday</p>
+              </div>
+              <span class="t-status t-pending">Pending</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

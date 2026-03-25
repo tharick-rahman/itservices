@@ -1,0 +1,372 @@
+/* --- Blog Page Specific CSS --- */
+
+/* Featured Post */
+.featured-post {
+  padding: 80px 0 40px;
+   margin-top: 20px;
+}
+
+.featured-card {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  background-color: var(--card-bg);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  align-items: center;
+  transition: transform var(--transition-speed);
+}
+
+.featured-card:hover {
+  transform: translateY(-5px);
+}
+
+.featured-img {
+  height: 100%;
+  min-height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.featured-img img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-speed);
+}
+
+.featured-card:hover .featured-img img {
+  transform: scale(1.05);
+}
+
+.featured-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  z-index: 10;
+}
+
+.featured-content {
+  padding: 40px;
+}
+
+.featured-meta {
+  display: flex;
+  gap: 15px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.featured-meta span i {
+  color: var(--primary-color);
+  margin-right: 5px;
+}
+
+.featured-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.featured-content h2 a:hover {
+  color: var(--primary-color);
+}
+
+.featured-content p {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+/* Categories Filter */
+.categories-filter {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.filter-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border: 1px solid var(--border-color);
+  background-color: transparent;
+  color: var(--text-color);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all var(--transition-speed);
+  font-weight: 500;
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+
+/* Main Blog Area */
+.main-blog-wrapper {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding-bottom: 80px;
+}
+
+/* Post List */
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.list-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 30px;
+  background-color: var(--bg-color);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform var(--transition-speed);
+}
+
+.list-card:hover {
+  transform: translateY(-5px);
+}
+
+.list-img {
+  height: 100%;
+  min-height: 250px;
+  position: relative;
+  overflow: hidden;
+}
+
+.list-img img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-speed);
+}
+
+.list-card:hover .list-img img {
+  transform: scale(1.05);
+}
+
+.list-content {
+  padding: 30px 30px 30px 0;
+}
+
+.list-content h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.list-content p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.sidebar-widget {
+  background-color: var(--card-bg);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.widget-title {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.widget-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background-color: var(--primary-color);
+}
+
+/* Author Spotlight */
+.author-spotlight {
+  text-align: center;
+}
+
+.author-spot-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 15px;
+  border: 3px solid var(--primary-color);
+}
+
+.author-spotlight h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.author-spotlight p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Popular Posts Widget */
+.popular-posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.popular-post-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 15px;
+  align-items: center;
+}
+
+.popular-post-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.popular-post-info h5 {
+  font-size: 0.95rem;
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.popular-post-info h5 a:hover {
+  color: var(--primary-color);
+}
+
+.popular-post-info span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 50px;
+}
+
+.page-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  font-weight: 600;
+  transition: all var(--transition-speed);
+}
+
+.page-btn:hover, .page-btn.active {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* Social Share in Sidebar */
+.sidebar-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sidebar-socials a {
+  flex: 1;
+  min-width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+  border-radius: 8px;
+  color: var(--text-color);
+  transition: all var(--transition-speed);
+  border: 1px solid var(--border-color);
+}
+
+.sidebar-socials a:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+  .main-blog-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .featured-card {
+    grid-template-columns: 1fr;
+  }
+  .featured-img {
+    min-height: 250px;
+  }
+  .list-card {
+    grid-template-columns: 1fr;
+  }
+  .list-content {
+    padding: 30px;
+  }
+}
+.final-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.final-cta .container {
+  max-width: 700px;
+  width: 100%;
+}
+
+.final-cta h2 {
+  margin-bottom: 15px;
+}
+
+.final-cta p {
+  margin-bottom: 25px;
+}
